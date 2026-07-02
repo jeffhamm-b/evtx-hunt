@@ -1,5 +1,8 @@
 # evtx-hunt
 
+[![tests](https://github.com/jeffhamm-b/evtx-hunt/actions/workflows/tests.yml/badge.svg)](https://github.com/jeffhamm-b/evtx-hunt/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A lightweight DFIR hunting framework for [EvtxECmd](https://github.com/EricZimmerman/evtx) JSON output.
 
 Point it at EvtxECmd JSONL, run a hunt, get three things back: an analyst timeline CSV, the original matching events as JSONL, and a summary of what was scanned and matched. The engine is a single standard-library Python file. Investigative capability lives in JSON hunt definitions — adding a hunt requires no Python changes.
@@ -276,7 +279,7 @@ python3 make_demo_data.py > demo_events.jsonl
 
 ## Contributing
 
-Hunt definitions are the easiest contribution — if you've built a hunt JSON for a log source not covered here (Kerberos, AppLocker, DNS, USB, MSI, Exchange...), open a PR. Keep hunts generic: no case-specific IOCs, and document noisy Event IDs in the `description`.
+Hunt definitions are the easiest contribution — if you've built a hunt JSON for a log source not covered here (Kerberos, AppLocker, DNS, USB, MSI, Exchange...), open a PR. Keep hunts generic: no case-specific IOCs, and document noisy Event IDs in the `description`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
 ## License
 
