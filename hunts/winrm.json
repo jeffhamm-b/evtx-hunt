@@ -1,0 +1,37 @@
+{
+  "name": "WinRM",
+  "activity": "WinRM or PowerShell remoting activity",
+  "description": "Searches for WinRM, WSMan, and PowerShell remoting activity.",
+  "terms": [
+    "WinRM",
+    "WSMan",
+    "WS-Management",
+    "PowerShell Remoting",
+    "Enter-PSSession",
+    "Invoke-Command",
+    "New-PSSession",
+    "wsmprovhost",
+    "wsmprovhost.exe",
+    "5985",
+    "5986"
+  ],
+  "providers": [
+    "Microsoft-Windows-WinRM"
+  ],
+  "event_ids": [
+    "6",
+    "16",
+    "91",
+    "142",
+    "145",
+    "169"
+  ],
+  "activity_map": {
+    "6": "WinRM service activity",
+    "16": "WinRM connection activity",
+    "91": "WinRM session activity",
+    "142": "WinRM authentication activity",
+    "145": "WinRM remote shell activity",
+    "169": "WinRM plugin activity"
+  }
+}

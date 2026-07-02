@@ -1,0 +1,53 @@
+{
+  "name": "PowerShell",
+  "activity": "Potential suspicious PowerShell activity",
+  "description": "Searches for encoded PowerShell, download cradles, in-memory execution, and offensive PowerShell techniques.",
+  "terms": [
+    "powershell",
+    "powershell.exe",
+    "pwsh",
+    "EncodedCommand",
+    "-enc",
+    "-encodedcommand",
+    "FromBase64String",
+    "IEX",
+    "Invoke-Expression",
+    "Invoke-WebRequest",
+    "DownloadString",
+    "DownloadFile",
+    "Net.WebClient",
+    "Reflection",
+    "Add-Type",
+    "ExecutionPolicy",
+    "Bypass",
+    "Hidden",
+    "WindowStyle",
+    "Invoke-Mimikatz",
+    "Invoke-Command",
+    "Start-BitsTransfer",
+    "comsvcs",
+    "MiniDump"
+  ],
+  "event_ids": [
+    "400",
+    "403",
+    "600",
+    "800",
+    "4103",
+    "4104",
+    "4688",
+    "1116",
+    "1117"
+  ],
+  "activity_map": {
+    "400": "PowerShell engine started",
+    "403": "PowerShell engine stopped",
+    "600": "PowerShell provider loaded",
+    "800": "PowerShell pipeline execution",
+    "4103": "PowerShell module logging",
+    "4104": "PowerShell script block logging",
+    "4688": "PowerShell process created",
+    "1116": "Defender detected PowerShell activity",
+    "1117": "Defender remediated PowerShell activity"
+  }
+}

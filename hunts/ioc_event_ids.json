@@ -1,0 +1,23 @@
+{
+  "name": "IOC Event IDs",
+  "activity": "Investigation-specific Event ID match",
+  "description": "Investigation-specific Event IDs. Process creation, service installation, explicit credential use, NTLM authentication, and Service Control Manager activity. Edit the event_ids list per case. Intended to be run with --contains-any over the case IOC list to control 4688/7036 volume.",
+
+  "event_ids": [
+    "4688",
+    "4697",
+    "4648",
+    "4776",
+    "7035",
+    "7036"
+  ],
+
+  "activity_map": {
+    "4688": "Process created",
+    "4697": "Service installed (Security)",
+    "4648": "Explicit credentials used",
+    "4776": "NTLM authentication",
+    "7035": "Service control command sent",
+    "7036": "Service state change"
+  }
+}

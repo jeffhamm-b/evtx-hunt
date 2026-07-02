@@ -1,0 +1,43 @@
+{
+  "name": "RDP Deep Dive",
+  "activity": "Remote Desktop activity",
+  "description": "Comprehensive RDP hunt including authentication, session lifecycle, reconnects, disconnects, shell startup, logoff, and disconnect reasons.",
+
+  "providers": [
+    "Microsoft-Windows-TerminalServices-RemoteConnectionManager",
+    "Microsoft-Windows-TerminalServices-LocalSessionManager"
+  ],
+
+  "terms": [
+    "Remote Desktop",
+    "RDP",
+    "RemoteConnectionManager",
+    "LocalSessionManager",
+    "ClientAddress",
+    "Source Network Address",
+    "SessionID",
+    "User authentication succeeded"
+  ],
+
+  "event_ids": [
+    "1149",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "39",
+    "40"
+  ],
+
+  "activity_map": {
+    "1149": "Successful RDP authentication",
+    "21": "New RDP session created",
+    "22": "RDP shell started",
+    "23": "RDP session logged off",
+    "24": "Existing RDP session disconnected",
+    "25": "Existing RDP session reconnected",
+    "39": "RDP session disconnect event",
+    "40": "RDP disconnect reason recorded"
+  }
+}

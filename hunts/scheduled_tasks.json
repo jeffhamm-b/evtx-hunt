@@ -1,0 +1,40 @@
+{
+  "name": "Scheduled Tasks",
+  "activity": "Scheduled task activity",
+  "description": "Deep-dive hunt for scheduled task creation, update, deletion, registration, and execution activity. This can be noisy and is intentionally not included in the default investigation meta-hunt.",
+  "terms": [
+    "TaskScheduler",
+    "Scheduled Task",
+    "schtasks",
+    "TaskName",
+    "TaskContent",
+    "Actions",
+    "Author",
+    "Command",
+    "Arguments"
+  ],
+  "event_ids": [
+    "106",
+    "140",
+    "141",
+    "200",
+    "201",
+    "4698",
+    "4699",
+    "4700",
+    "4701",
+    "4702"
+  ],
+  "activity_map": {
+    "106": "Scheduled task registered",
+    "140": "Scheduled task updated",
+    "141": "Scheduled task deleted",
+    "200": "Scheduled task action started",
+    "201": "Scheduled task action completed",
+    "4698": "Scheduled task created",
+    "4699": "Scheduled task deleted",
+    "4700": "Scheduled task enabled",
+    "4701": "Scheduled task disabled",
+    "4702": "Scheduled task updated"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Persistence",
+  "activity": "Potential persistence activity",
+  "description": "High-value persistence hunt for services, Run keys, WMI permanent events, IFEO debugger abuse, and selected scheduled task Security events. Noisy TaskScheduler Operational events are excluded from this hunt.",
+  "terms": [
+    "ServiceName",
+    "ImagePath",
+    "CreateService",
+    "New-Service",
+    "AutoStart",
+    "Run\\",
+    "RunOnce",
+    "CurrentVersion\\Run",
+    "CurrentVersion\\RunOnce",
+    "Startup",
+    "Winlogon",
+    "Userinit",
+    "IFEO",
+    "Image File Execution Options",
+    "Debugger",
+    "__EventFilter",
+    "__EventConsumer",
+    "__FilterToConsumerBinding"
+  ],
+  "event_ids": [
+    "4698",
+    "4699",
+    "4700",
+    "4701",
+    "4702",
+    "7045"
+  ],
+  "activity_map": {
+    "4698": "Scheduled task created",
+    "4699": "Scheduled task deleted",
+    "4700": "Scheduled task enabled",
+    "4701": "Scheduled task disabled",
+    "4702": "Scheduled task updated",
+    "7045": "Service installed"
+  }
+}

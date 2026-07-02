@@ -1,0 +1,17 @@
+{
+  "name": "RDP",
+  "activity": "Remote Desktop activity",
+  "description": "High-value inbound RDP authentication and session activity. Uses provider-specific Event ID matching so Event IDs are not treated as globally unique. Focuses on successful authentication, new sessions, disconnects, and reconnects.",
+
+  "provider_event_ids": {
+    "Microsoft-Windows-TerminalServices-RemoteConnectionManager": ["1149"],
+    "Microsoft-Windows-TerminalServices-LocalSessionManager": ["21", "24", "25"]
+  },
+
+  "activity_map": {
+    "1149": "Successful RDP authentication",
+    "21": "New RDP session created",
+    "24": "Existing RDP session disconnected",
+    "25": "Existing RDP session reconnected"
+  }
+}

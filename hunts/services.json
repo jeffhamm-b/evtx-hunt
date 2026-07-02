@@ -1,0 +1,23 @@
+{
+  "name": "Services",
+  "activity": "Potential service creation or modification activity",
+  "description": "Searches for Windows service creation and service-related execution paths.",
+  "terms": [
+    "ServiceName",
+    "ImagePath",
+    "CreateService",
+    "New-Service",
+    "sc.exe",
+    "binPath",
+    "Service Control Manager",
+    "7045"
+  ],
+  "event_ids": [
+    "7045",
+    "4697"
+  ],
+  "activity_map": {
+    "7045": "Service installed",
+    "4697": "Service installed"
+  }
+}

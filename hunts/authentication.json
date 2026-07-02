@@ -1,0 +1,36 @@
+{
+  "name": "Authentication",
+  "activity": "Authentication activity",
+  "description": "Searches for successful and failed logons, explicit credential use, special privileges, and NTLM authentication.",
+  "terms": [
+    "LogonType",
+    "IpAddress",
+    "WorkstationName",
+    "TargetUserName",
+    "SubjectUserName",
+    "NTLM",
+    "STATUS_LOGON_FAILURE",
+    "STATUS_WRONG_PASSWORD",
+    "STATUS_ACCOUNT_DISABLED",
+    "STATUS_ACCOUNT_EXPIRED",
+    "STATUS_PASSWORD_EXPIRED"
+  ],
+  "event_ids": [
+    "4624",
+    "4625",
+    "4634",
+    "4647",
+    "4648",
+    "4672",
+    "4776"
+  ],
+  "activity_map": {
+    "4624": "Successful logon",
+    "4625": "Failed logon",
+    "4634": "Account logged off",
+    "4647": "User initiated logoff",
+    "4648": "Explicit credentials used",
+    "4672": "Special privileges assigned",
+    "4776": "NTLM authentication"
+  }
+}

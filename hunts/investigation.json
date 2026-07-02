@@ -1,0 +1,10 @@
+{
+  "name": "Investigation Triage",
+  "description": "First-pass triage meta-hunt. Runs selected high-value hunts and merges the results.",
+  "include": [
+    "credential_access",
+    "lateral_movement",
+    "smb",
+    "services"
+  ]
+}

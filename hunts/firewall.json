@@ -1,0 +1,42 @@
+{
+  "name": "Firewall and Network Filtering",
+  "activity": "Firewall or network filtering activity",
+  "description": "Searches for Windows Firewall, WFP, and connection filtering events.",
+  "terms": [
+    "Firewall",
+    "WFP",
+    "Filtering Platform",
+    "SourceAddress",
+    "DestAddress",
+    "SourcePort",
+    "DestPort",
+    "Protocol",
+    "Allowed",
+    "Blocked",
+    "Rule",
+    "Filter",
+    "LayerName"
+  ],
+  "event_ids": [
+    "5152",
+    "5154",
+    "5156",
+    "5157",
+    "5158",
+    "2004",
+    "2005",
+    "2006",
+    "2033"
+  ],
+  "activity_map": {
+    "5152": "Network packet blocked",
+    "5154": "Application permitted to listen",
+    "5156": "Network connection allowed",
+    "5157": "Network connection blocked",
+    "5158": "Listening port allowed",
+    "2004": "Firewall rule added",
+    "2005": "Firewall rule modified",
+    "2006": "Firewall rule deleted",
+    "2033": "Firewall setting changed"
+  }
+}

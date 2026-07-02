@@ -1,0 +1,36 @@
+{
+  "name": "WMI",
+  "activity": "WMI activity",
+  "description": "Searches for WMI execution, WMI provider activity, remote WMI use, and WMI permanent event subscription artifacts.",
+  "terms": [
+    "WMI",
+    "wmiprvse",
+    "WmiPrvSE.exe",
+    "Win32_Process",
+    "Create",
+    "__EventFilter",
+    "__EventConsumer",
+    "__FilterToConsumerBinding",
+    "CommandLineEventConsumer",
+    "ActiveScriptEventConsumer",
+    "root\\subscription",
+    "IWbemServices"
+  ],
+  "providers": [
+    "Microsoft-Windows-WMI-Activity"
+  ],
+  "event_ids": [
+    "5857",
+    "5858",
+    "5859",
+    "5860",
+    "5861"
+  ],
+  "activity_map": {
+    "5857": "WMI provider started",
+    "5858": "WMI operation error",
+    "5859": "WMI provider operation",
+    "5860": "WMI temporary event consumer",
+    "5861": "WMI permanent event consumer"
+  }
+}

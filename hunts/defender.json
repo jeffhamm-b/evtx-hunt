@@ -1,0 +1,40 @@
+{
+  "name": "Microsoft Defender",
+  "activity": "Microsoft Defender detection or remediation",
+  "description": "Searches for Microsoft Defender detections, remediation actions, blocked behavior, and malware classifications.",
+  "terms": [
+    "Threat",
+    "Detected",
+    "Blocked",
+    "Remediated",
+    "Quarantine",
+    "Removed",
+    "Behavior",
+    "VirTool",
+    "Trojan",
+    "Credential",
+    "LSASS",
+    "DumpLsass",
+    "Severe",
+    "Action"
+  ],
+  "providers": [
+    "Microsoft-Windows-Windows Defender"
+  ],
+  "event_ids": [
+    "1116",
+    "1117",
+    "1118",
+    "1119",
+    "1121",
+    "5007"
+  ],
+  "activity_map": {
+    "1116": "Defender detected threat",
+    "1117": "Defender remediated threat",
+    "1118": "Defender remediation failed",
+    "1119": "Defender severe threat detected",
+    "1121": "Defender behavior blocked",
+    "5007": "Defender configuration changed"
+  }
+}

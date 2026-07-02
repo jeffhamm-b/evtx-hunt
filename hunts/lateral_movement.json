@@ -1,0 +1,47 @@
+{
+  "name": "Lateral Movement",
+  "activity": "Potential lateral movement activity",
+  "description": "Searches for SMB, PsExec, remote service creation, WinRM, WMI, RDP, and administrative shares.",
+  "terms": [
+    "PsExec",
+    "PsExecSvc",
+    "PAExec",
+    "RemCom",
+    "ADMIN$",
+    "IPC$",
+    "C$",
+    "svcctl",
+    "SC_MANAGER",
+    "winrm",
+    "WMI",
+    "wmiprvse",
+    "RemoteDesktop",
+    "RDP",
+    "TermService",
+    "NetUse",
+    "SMB",
+    "FileShare",
+    "SessionSetup",
+    "TreeConnect"
+  ],
+  "event_ids": [
+    "4624",
+    "4625",
+    "4648",
+    "4672",
+    "4776",
+    "5140",
+    "5145",
+    "7045"
+  ],
+  "activity_map": {
+    "4624": "Successful logon",
+    "4625": "Failed logon",
+    "4648": "Explicit credentials used",
+    "4672": "Special privileges assigned",
+    "4776": "NTLM authentication",
+    "5140": "SMB share accessed",
+    "5145": "SMB object access",
+    "7045": "Remote service installed"
+  }
+}

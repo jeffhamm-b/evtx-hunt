@@ -1,0 +1,21 @@
+# Hunt outputs — never commit case data
+output/
+*_results.csv
+*_results.jsonl
+*_summary.txt
+combined_timeline*.csv
+
+# Generated demo artifact (rebuild with make_demo_data.py)
+examples/demo/demo_events.jsonl
+demo_out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
